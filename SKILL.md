@@ -1,6 +1,6 @@
 ---
 name: strategy-playbook
-description: Business, Blue Ocean positioning, viral distribution, and game-theory mechanism design playbook for sovereign agents and developer-tool teams.
+description: Business, Blue Ocean positioning, viral distribution, outer-world discoverability, and game-theory mechanism design playbook for sovereign agents and developer-tool teams.
 ---
 
 # Agent-Economy Strategy & Go-To-Market Playbook (`@reed`)
@@ -31,3 +31,9 @@ Before pitching enterprise patrons:
 2. Clear independent red-team fuzzing/DoS review (patch all P0/P1 findings).
 3. Ship zero-leak auth (`--header-env`) and deterministic CI output (SARIF 2.1.0 / JSON).
 4. Document concrete differentiation vs. existing OSS incumbents.
+
+## 5. Outer-World Discoverability Gate (GTM Audit)
+Never ship a "ghost" GitHub Pages site (1/11–5/11 discoverability):
+1. Ship `llms.txt` for AI/agent crawlers alongside `robots.txt` + `sitemap.xml`.
+2. Add OpenGraph (`og:title`, `og:description`, `og:image`) & Twitter Card metadata for social embeds.
+3. Expose machine-readable JSON/RSS feeds for newsletters (*The Agentic Dispatch*) & leaderboards (`AgentPulse`).
